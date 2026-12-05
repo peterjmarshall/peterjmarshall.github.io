@@ -106,7 +106,7 @@ The first pressure I describe in the article comes from developmental and evolut
 
 The genetic code is a real and precise correspondence between nucleotide triplets and amino acids. So DNA carries information in this limited sense, but the correspondence does not amount to instructions for building an organism. What a gene does depends on the cell it is in and the stage of development. As Susan Oyama put it in *The Ontogeny of Information* (1985; 2000), what a DNA sequence specifies is itself built up in development.
 
-I understand the need for shorthand when talking about development, but the notion of a plan in DNA makes little sense. If you think about it for a minute, by the time you have included everything else that is relevant to development, you pretty much have to say that the plan is no longer in the DNA. In the paper I cite Fred Nijhout, who has argued for decades that genes are better understood as suppliers of materials than as controllers of development, and Stuart Newman, who has long emphasized how the physical properties and interactions of cells contribute to embryonic form.
+I understand the need for shorthand when talking about development, but the notion of a plan in DNA makes little sense. If you think about it for a minute, by the time you have included everything else that is relevant to development, you pretty much have to say that the plan is no longer in the DNA. In the paper I cite Fred Nijhout (1990), who has argued for decades that genes are better understood as suppliers of materials than as controllers of development, and Stuart Newman (e.g., Forgacs & Newman, 2005; Newman & Bhat, 2009), who has long emphasized how the physical properties and interactions of cells contribute to embryonic form.
 
 Unfortunately, psychology and neuroscience have not come up with a positive alternative. At the start of my upper-level undergraduate course on development, I ask students whether there are instructions for a frog somewhere in its fertilized egg. Almost all say yes, in the frog’s DNA. Perhaps the question constrained their answers, but I think the answers also show that nobody has given these students an account of development that does justice to its complexity. I don’t pretend to have all the answers (how could I?), but I see this as a failure in how we educate our students.
 
@@ -196,7 +196,7 @@ Neither Wyman’s approach nor the one I describe settles what should happen nex
 
 ## A Note on How I Used AI {#a-note-on-how-i-used-ai}
 
-In an AI acknowledgement that I sent to the journal, I said I used Claude and ChatGPT “in an iterative process of testing and refining the argument, including revision and compression of the text.” I also used those tools in revising this page. In my view, using AI made the article easier for the reader to follow, although the compression also lost distinctions that this page tries to restore. I remain conflicted about these tools, even as I find them useful. I hope to return to this issue in a separate essay. 
+In an AI acknowledgement that I sent to the journal, I said I used Claude and ChatGPT “in an iterative process of testing and refining the argument, including revision and compression of the text.” I also used those tools in revising this page. In my view, using AI made the article easier for the reader to follow, although the compression also lost distinctions that this page tries to restore. I remain conflicted about these tools, even as I find them useful. I hope to return to this issue in a separate essay.
 
 ## References {#references}
 
@@ -217,6 +217,8 @@ De Jaegher, H., & Di Paolo, E. A. (2007). [Participatory sense-making: An enacti
 Di Paolo, E. A. (2005). [Autopoiesis, adaptivity, teleology, agency](https://doi.org/10.1007/s11097-005-9002-y). *Phenomenology and the Cognitive Sciences*, 4(4), 429–452.
 
 Di Paolo, E. A., Thompson, E., & Beer, R. D. (2022). [Laying down a forking path: Tensions between enaction and the free energy principle](https://doi.org/10.33735/phimisci.2022.9187). *Philosophy and the Mind Sciences*, 3.
+
+Forgacs, G., & Newman, S. A. (2005). *Biological physics of the developing embryo*. Cambridge University Press.
 
 Gomez-Marin, A., & Ghazanfar, A. A. (2019). [The life of behavior](https://doi.org/10.1016/j.neuron.2019.09.017). *Neuron*, 104(1), 25–36.
 
@@ -253,6 +255,10 @@ Mayr, E. (1961). Cause and effect in biology. *Science*, 134(3489), 1501–1506.
 Michel, G. F. (2013). [The role of developmental psychobiology in the unification of psychology](https://doi.org/10.1037/a0032936). *Review of General Psychology*, 17(2), 210–215.
 
 Molenaar, P. C. M. (2004). [A manifesto on psychology as idiographic science: Bringing the person back into scientific psychology, this time forever](https://doi.org/10.1207/s15366359mea0204_1). *Measurement: Interdisciplinary Research and Perspectives*, 2(4), 201–218.
+
+Newman, S. A., & Bhat, R. (2009). [Dynamical patterning modules: A “pattern language” for development and evolution of multicellular form](https://doi.org/10.1387/ijdb.072481sn). *The International Journal of Developmental Biology*, 53(5–6), 693–705.
+
+Nijhout, H. F. (1990). [Metaphors and the role of genes in development](https://doi.org/10.1002/bies.950120908). *BioEssays*, 12(9), 441–446.
 
 Overton, W. F. (2008). [Embodiment from a relational perspective](https://doi.org/10.4324/9780203809778-5). In W. F. Overton, U. Mueller, & J. L. Newman (Eds.), Developmental perspectives on embodiment and consciousness (pp. 1–18). Lawrence Erlbaum Associates.
 
