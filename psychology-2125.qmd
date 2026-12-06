@@ -41,6 +41,8 @@ I welcome questions, comments, and discussion about the article or this commenta
 
 <li><a href="#studying-development">Studying Development</a></li>
 
+<li><a href="#living-and-artificial-systems">Living and Artificial Systems</a></li>
+
 <li><a href="#what-would-have-to-happen">What Would Have to Happen?</a></li>
 
 <li><a href="#what-is-at-stake">What Is at Stake</a></li>
@@ -151,6 +153,14 @@ I also draw on Ram and Gerstorf (2009), who show how variation within a person c
 
 The same question applies to psychological constructs. In the article I suggest that memory, emotion, intelligence, and identity be studied less as internal structures to be measured than as patterns of activity that people sustain over time. Near the end, the article turns these nouns into verbs, asking how ways of perceiving, acting, remembering, feeling, and relating become organized through development and how they are sustained or remade as conditions change. Treated as a structure, memory is something a person has, located somewhere and available to be measured. Treated as a way of acting, remembering is something a person does, and it has a history: it took shape through what the person has done in particular circumstances, and it continues because that activity continues. The question then moves from where memory resides to how a person’s ways of remembering formed and what keeps them going.
 
+## Living and Artificial Systems {#living-and-artificial-systems}
+
+The third pressure comes from AI. In the article, AI serves mainly as a contrast case for the idea that things can go better or worse for living things. The article calls AI an “existential disciplinary pressure,” which is stronger than the contrast warrants: AI makes an existing distinction harder to ignore, but it supplies no new evidence for it.
+
+Present language models do not appear to have anything at stake in what they do. A living being produces and replaces the structures that make it up, and if that activity stops, the being comes apart. It also regulates what it does in relation to what keeps it going, which is why things can go better or worse for it. Nothing comparable happens when a language model stops running, and the power, cooling, and repair it relies on come from infrastructure that people build and maintain. People depend on infrastructure too, but they also keep themselves going, and the models do not. I discussed related points in [a public-facing piece for *The Conversation*](https://theconversation.com/no-ai-systems-dont-have-a-drive-to-survive-a-developmental-psychologist-explains-why-it-only-looks-that-way-290775).
+
+Whatever we conclude about AI systems, people are making them part of their lives, and the systems’ responses can matter to the people who use them. How do those exchanges change the way people understand their circumstances, and what comes to matter to them as a result? The article does not take up that question, but psychology could study it developmentally by following how these exchanges become part of people’s lives over time. I explore it further in the [Coda to *Enacting Life*](https://enacting.life/coda.html).
+
 ## What Would Have to Happen? {#what-would-have-to-happen}
 
 The article is a forecast, not a proposal for a research program. It identifies pressures that could change psychology’s background assumptions about what it studies and what an explanation should look like.
@@ -174,12 +184,6 @@ The argument bears on applied work too, although I do not do that kind of work m
 None of this means replacing research with case studies or setting aside what group data show. How common a difficulty is, and how an intervention shifts outcomes across a population, are real questions. They differ from asking how a particular person’s way of living came about and what keeps it going. A general answer to that second question would describe kinds of process, where group data give a pattern that fits the average and may hold for no one in particular.
 
 The article comes out of a broader concern with what holds things together and how they come apart. Understanding what sustains a way of living, including how the conditions of a life make some possibilities available and others difficult, may help us see which constraints could change and what changing them would involve. It may also give us reasons to reconsider those conditions, although some of them are beyond a person’s control, and the means to change them are not equally available to everyone. As I suggest below, psychology cannot establish on its own which alternative arrangements would work or whether we should pursue them.
-
-In the second half of the article, AI serves mainly as a contrast case for the idea that things can go better or worse for living things. The article calls AI an “existential disciplinary pressure,” which is stronger than the contrast warrants: AI makes an existing distinction harder to ignore, but it supplies no new evidence for it.
-
-Present language models do not appear to have anything at stake in what they do. A living being produces and replaces the structures that make it up, and if that activity stops, the being comes apart. It also regulates what it does in relation to what keeps it going, which is why things can go better or worse for it. Nothing comparable happens when a language model stops running, and the power, cooling, and repair it relies on come from infrastructure that people build and maintain. People depend on infrastructure too, but they also keep themselves going, and the models do not. I discussed related points in [a public-facing piece for *The Conversation*](https://theconversation.com/no-ai-systems-dont-have-a-drive-to-survive-a-developmental-psychologist-explains-why-it-only-looks-that-way-290775).
-
-Whatever we conclude about AI systems, people are making them part of their lives, and the systems’ responses can matter to the people who use them. How do those exchanges change the way people understand their circumstances, and what comes to matter to them as a result? The article does not take up that question, but psychology could study it developmentally by following how these exchanges become part of people’s lives over time. I explore it further in the [Coda to *Enacting Life*](https://enacting.life/coda.html).
 
 ## Why I Came to This Argument {#why-i-came-to-this-argument}
 
