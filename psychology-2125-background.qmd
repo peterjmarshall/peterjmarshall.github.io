@@ -1,5 +1,5 @@
 ---
-title: "How I Came to This Argument"
+title: "PPS 2125: How I Came to This Argument"
 lang: en
 from: markdown-smart
 format:
