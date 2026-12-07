@@ -93,7 +93,7 @@ Natural Sciences (Part II Zoology)
 
 ::: {.cv-refs .cv-publications}
 
-Marshall, P. J. (in press). Psychology in 2125: A developmental science of living sense-making. *Perspectives on Psychological Science*. <https://doi.org/10.1177/17456916261477319>. Preprint available at <https://www.psyarxiv.org/preprint/d7y3n/v3>
+Marshall, P. J. (in press). Psychology in 2125: A developmental science of living sense-making. *Perspectives on Psychological Science*. <https://doi.org/10.1177/17456916261477319>. Preprint available at <https://www.psyarxiv.org/preprint/d7y3n/v3>. Author commentary available at <https://peterjmarshall.com/psychology-2125.html>
 
 Campbell, K., Horger, M. N., Pavlakos, G., Simonetti, V., Bulgheroni, M., Parma, V., & Marshall, P. J. (2026). Longitudinal infant prehension development: Novel insights from the moment of first contact. *Developmental Psychobiology*, *68*, e70218. <https://doi.org/10.1002/dev.70218>
 
