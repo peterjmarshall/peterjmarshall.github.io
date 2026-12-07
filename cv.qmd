@@ -93,7 +93,7 @@ Natural Sciences (Part II Zoology)
 
 ::: {.cv-refs .cv-publications}
 
-Marshall, P. J. (in press). Psychology in 2125: A developmental science of living sense-making. *Perspectives on Psychological Science*. <https://doi.org/10.1177/17456916261477319>. Preprint available at <https://doi.org/10.31234/osf.io/d7y3n_v3>
+Marshall, P. J. (in press). Psychology in 2125: A developmental science of living sense-making. *Perspectives on Psychological Science*. <https://doi.org/10.1177/17456916261477319>. Preprint available at <https://www.psyarxiv.org/preprint/d7y3n/v3>
 
 Campbell, K., Horger, M. N., Pavlakos, G., Simonetti, V., Bulgheroni, M., Parma, V., & Marshall, P. J. (2026). Longitudinal infant prehension development: Novel insights from the moment of first contact. *Developmental Psychobiology*, *68*, e70218. <https://doi.org/10.1002/dev.70218>
 
@@ -107,7 +107,7 @@ Langer, A., Wilson, J. R., Howard, L., & Marshall, P. J. (2026). The influence o
 
 Wilson, J. R., Langer, A., Howard, L., & Marshall, P. J. (2025). Age-related differences in children's spontaneous gesturing with a robot versus human instructor. In *2025 34th IEEE International Conference on Robot and Human Interactive Communication (RO-MAN)* (pp. 43–50). IEEE. <https://doi.org/10.1109/RO-MAN63969.2025.11217556>
 
-Marshall, P. J. (2024). Towards a biologically coherent account of the brain and how it develops. *Human Development, 68*(5–6), 209–220. <https://doi.org/10.1159/000540024>
+Marshall, P. J. (2024). Towards a biologically coherent account of the brain and how it develops. *Human Development, 68*(5–6), 209–220. <https://doi.org/10.1159/000540024> Preprint at <https://www.psyarxiv.org/preprint/d9f6p/v1>
 
 Horger, M. N., Campbell, K., & Marshall, P. J. (2024). Electrophysiological responses to digit stimulation in a tactile oddball paradigm. *International Journal of Psychophysiology, 203*, Article 112391. <https://doi.org/10.1016/j.ijpsycho.2024.112391>
 
