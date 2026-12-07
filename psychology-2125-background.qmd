@@ -21,7 +21,7 @@ Towards the end of my time in Maryland, I became drawn to a particular rhythm in
 
 Partly through conversations with Willis Overton at Temple, I also became more interested in theory, including how to understand the role of physiological measures in psychology. After a lot of reading during a sabbatical semester, I wrote a 2009 paper in *Perspectives on Psychological Science* on “Relating Psychology and Neuroscience: Taking Up the Challenges.”
 
-The basic argument of that article was that psychology and neuroscience needed a better account of their relation. Reducing psychology to neuroscience would not provide that account, and just saying they represent different levels of analysis would not do the job either. I argued that embodiment offered a more integrative starting point: understanding the brain as part of an active organism engaged with its world.
+The basic argument of that paper (Marshall, 2009) was that psychology and neuroscience needed a better account of their relation. Reducing psychology to neuroscience would not provide that account, and just saying they represent different levels of analysis would not do the job either. I argued that embodiment offered a more integrative starting point: understanding the brain as part of an active organism engaged with its world.
 
 After that paper came out, an eminent neuroscientist who worked in the area of learning and memory wrote to me to say how wrong I was. He said that as we head further into the 21st century, the study of mind would become the study of the brain. I didn’t think this was an entirely fair critique, given that part of my argument concerned how mainstream cognitive psychology had neglected neuroscience. He saw my article as anti-neuroscience, but I don’t see it that way at all. It was pro-organism.
 
@@ -52,6 +52,8 @@ One course can only do so much, given what students have learned before. They ar
 Jablonka, E. (2023). [Interacting networks in social landscapes: A devo-evo approach to sociocultural dynamics](https://doi.org/10.1159/000533164). *Human Development*, 67(5–6), 288–304.
 
 Marshall, P. J. (2009). [Relating psychology and neuroscience: Taking up the challenges](https://doi.org/10.1111/j.1745-6924.2009.01111.x). *Perspectives on Psychological Science*, 4(2), 113–125.
+
+## Writings on Embodiment and Development {#writings-on-embodiment-and-development}
 
 Marshall, P. J. (2014). [Beyond different levels: Embodiment and the developmental system](https://doi.org/10.3389/fpsyg.2014.00929). *Frontiers in Psychology*, 5, Article 929.
 
