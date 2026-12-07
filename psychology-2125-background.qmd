@@ -31,7 +31,7 @@ My thinking about embodiment is still a work in progress, and it has developed t
 
 The 2022 JPS meeting in Philadelphia, organized by Robert Lickliter, David Moore, and David Witherington, had the theme of “Putting Development Back into Evolution.” Hearing the invited presentations at that meeting brought home to me how much psychology could learn from contemporary discussions in biology, and how little of that discussion had reached the wider discipline. That meeting also featured a plenary talk by Eva Jablonka that she wrote up into a 2023 paper in *Human Development* and that informed my account in the *Perspectives* piece of how the discipline might change.
 
-The 2023 JPS meeting was in Madrid, with the theme “Bringing theory to the forefront of developmental neuroscience,” organized by Caitlin Mahy and Susan Rivera. I gave an [invited address there](https://youtu.be/e4174Ih2niE) that became a 2024 article in *Human Development* with the unassuming title “Towards a Biologically Coherent Account of the Brain and How It Develops.” In that paper, I presented an embodied view of brain development that began from the fact that the brain evolved in moving animals in which nervous systems were already present, and that the brain develops in relation to the particular body it is part of. 
+The 2023 JPS meeting was in Madrid, with the theme “Bringing theory to the forefront of developmental neuroscience,” organized by Caitlin Mahy and Susan Rivera. I gave an [invited address there](https://youtu.be/e4174Ih2niE) that became a 2024 article in *Human Development* with the unassuming title “Towards a Biologically Coherent Account of the Brain and How It Develops.” In that paper, I presented an embodied view of brain development that began from the fact that the brain evolved in moving animals in which nervous systems were already present, and that the brain develops in relation to the particular body it is part of. A preprint of that article is available at https://www.psyarxiv.org/preprint/d9f6p/v1
 
 Another influence has been my involvement with the Society for the Study of Human Development (SSHD), which helped me appreciate the value of methods for studying change within individuals. Preparing my presidential address for the society’s 2025 meeting also gave me a chance to work through some of the ideas I was developing in the *Perspectives* paper.
 
@@ -61,6 +61,6 @@ Marshall, P. J. (2015). [Neuroscience, embodiment, and development](https://doi.
 
 Marshall, P. J. (2016). [Embodiment and human development](https://doi.org/10.1111/cdep.12190). *Child Development Perspectives*, 10(4), 245–250.
 
-Marshall, P. J. (2024). [Towards a biologically coherent account of the brain and how it develops](https://doi.org/10.1159/000540024). *Human Development*, 68(5–6), 209–220.
+Marshall, P. J. (2024). [Towards a biologically coherent account of the brain and how it develops](https://doi.org/10.1159/000540024). *Human Development*, 68(5–6), 209–220. Preprint at https://www.psyarxiv.org/preprint/d9f6p/v1
 
 Marshall, P. J., Houser, T. M., & Weiss, S. M. (2021). [The shared origins of embodiment and development](https://doi.org/10.3389/fnsys.2021.726403). *Frontiers in Systems Neuroscience*, 15, Article 726403.
