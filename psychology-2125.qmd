@@ -17,7 +17,7 @@ Marshall, P. J. (in press). Psychology in 2125: A developmental science of livin
 
 The special issue containing the article is due out in early 2027. The article will then be available at <https://doi.org/10.1177/17456916261477319>.
 
-A preprint is available at <https://doi.org/10.31234/osf.io/d7y3n_v3>.
+A preprint is available at <https://www.psyarxiv.org/preprint/d7y3n/v3>.
 
 I welcome questions, comments, and discussion about the article or this commentary. You can reach me at [peter.marshall\@temple.edu](mailto:peter.marshall@temple.edu){.email}.
 
@@ -111,7 +111,7 @@ How do these ideas apply to analyzing data? In the article I mention Molenaar (2
 
 I also draw on Ram and Gerstorf (2009), who show how variation within a person can be informative instead of being treated as noise. Fluctuations over minutes or days can show how a person adjusts to changing circumstances, and how those adjustments relate to change over longer periods. I am interested in the possibility that relatively stable patterns of activity are maintained through ongoing adjustment, so that a pattern which looks dependable over months or years need not be static. Ram and Gerstorf give us ways to study variation across timescales, but explaining what holds a person’s ways of living together takes more than describing those temporal patterns.
 
-The same question applies to psychological constructs. In the article I suggest that memory, emotion, intelligence, and identity be studied less as internal structures to be measured than as patterns of activity that people sustain over time. Near the end, the article turns these nouns into verbs, asking how ways of perceiving, acting, remembering, feeling, and relating become organized through development and how they are sustained or remade as conditions change. 
+The same question applies to psychological constructs. In the article I suggest that memory, emotion, intelligence, and identity be studied less as internal structures to be measured than as patterns of activity that people sustain over time. Near the end, the article turns these nouns into verbs, asking how ways of perceiving, acting, remembering, feeling, and relating become organized through development and how they are sustained or remade as conditions change.
 
 Treated as a structure, memory is something a person has, located somewhere and available to be measured. Treated as a way of acting, remembering is something a person does, and it has a history: it took shape through what the person has done in particular circumstances, and it continues because that activity continues. The question then moves from where memory resides to how a person’s ways of remembering formed and what keeps them going. None of this means memory cannot be studied, or that people do not remember in broadly similar ways. They do, because people share a bodily and neural organization and grow up in shared practices. Those similarities are part of what needs explaining, as kinds of process that recur across people with different histories.
 
@@ -139,7 +139,7 @@ We develop among other people, in practices and circumstances that have historie
 
 ## Embodiment {#embodiment}
 
-Sense-making is always the activity of a particular living body, and the book often taken as the starting point of the enactivist tradition is, after all, called *The Embodied Mind*. I use the term *embodiment* sparingly in the article, but it lies underneath two of its moves: the shift from asking where a capacity is located to asking how a person's ways of engaging with the world become organized through development, and the claim that an organism's own activity becomes part of the conditions for its further development. 
+Sense-making is always the activity of a particular living body, and the book often taken as the starting point of the enactivist tradition is, after all, called *The Embodied Mind*. I use the term *embodiment* sparingly in the article, but it lies underneath two of its moves: the shift from asking where a capacity is located to asking how a person's ways of engaging with the world become organized through development, and the claim that an organism's own activity becomes part of the conditions for its further development.
 
 I have written about embodiment and development in a series of published pieces, and my thinking on the topic continues to evolve. Following the enactivist tradition (e.g., Thompson, 2007), I take the organization of a living being's body and brain to be constitutive of its cognition and experience, and not only an influence on them. The article notes that the weaker view is how embodiment was absorbed into the computational framework without changing it: through the term "embodied cognition," the body became one influence on cognition among others, while cognition itself stayed where it was.
 
@@ -245,7 +245,7 @@ Lickliter, R., & Moore, D. S. (2023). [Molecular and systemic epigenetic inherit
 
 Marshall, P. J. (2013). [Coping with complexity: Developmental systems and multilevel analyses in developmental psychopathology](https://doi.org/10.1017/S0954579413000631). *Development and Psychopathology*, 25(4, Part 2), 1311–1324.
 
-Marshall, P. J. (2024). [Towards a biologically coherent account of the brain and how it develops](https://doi.org/10.1159/000540024). *Human Development*, 68(5–6), 209–220.
+Marshall, P. J. (2024). [Towards a biologically coherent account of the brain and how it develops](https://doi.org/10.1159/000540024). *Human Development*, 68(5–6), 209–220. Preprint at <https://www.psyarxiv.org/preprint/d9f6p/v1>
 
 Maturana, H. R., & Varela, F. J. (1980). [*Autopoiesis and cognition: The realization of the living*](https://doi.org/10.1007/978-94-009-8947-4). D. Reidel.
 
