@@ -137,6 +137,8 @@ Much of what matters to us as human beings seems to have little to do with susta
 
 There are further questions to be asked about how things acquire a particular significance in a person's life. Learning to read changes what we can encounter on a printed page, but knowing how someone came to read tells us very little about how a particular book came to matter to them. Much of what I would like to understand about human development lies in the relation between these two questions. We develop particular capacities in the course of our lives with other people, but we also develop particular interests, concerns, and commitments. In the article I am suggesting that how things come to matter to a person should be much more central to what we study in psychology.
 
+Something that is not much discussed in the article is the role of lived experience. It is also an aspect of embodiment that I give relatively little attention to in *Enacting Life*, in part because I have wanted to see how far we can get in understanding the biological grounds of sense-making without making claims about subjective experience. But in thinking about a developmental psychology of persons, I am interested in how we might relate the study of how a person's activity comes to be organized to the study of how they experience their lives. One way I think about this is to treat lived experience as a form of sense-making at the level of the person, which has a developmental history of its own. Margaret Beale Spencer's phenomenological variant of ecological systems theory (PVEST) comes close to this in making how young people interpret their circumstances central to an ecological account of development (Spencer et al., 1997).
+
 ## Living and Artificial Systems {#living-and-artificial-systems}
 
 The pressure from AI is somewhat different from the other two. Psychology could take recent developments in AI as lending further support to a computational view of mind. But I think these developments should also lead us to ask what we are interested in studying in people that we would not be studying in these artificial systems.
@@ -268,6 +270,8 @@ Oyama, S. (2000). [*The ontogeny of information: Developmental systems and evolu
 Ram, N., & Gerstorf, D. (2009). [Time-structured and net intraindividual variability: Tools for examining the development of dynamic characteristics and processes](https://doi.org/10.1037/a0017915). *Psychology and Aging*, 24(4), 778–791.
 
 Reynolds, A. S. (2022). [*Understanding metaphors in the life sciences*](https://doi.org/10.1017/9781108938778). Cambridge University Press.
+
+Spencer, M. B., Dupree, D., & Hartmann, T. (1997). [A phenomenological variant of ecological systems theory (PVEST): A self-organization perspective in context](https://doi.org/10.1017/S0954579497001454). *Development and Psychopathology*, 9(4), 817–833.
 
 Thelen, E., & Smith, L. B. (1994). *A dynamic systems approach to the development of cognition and action*. MIT Press.
 
