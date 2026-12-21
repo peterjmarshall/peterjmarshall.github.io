@@ -1,0 +1,104 @@
+---
+pagetitle: "Developmental Science Lab, Temple University"
+description: "Developmental Science Lab, Department of Psychology and Neuroscience, Temple University."
+format:
+  html:
+    title-block-style: none
+    include-before-body: navigation.html
+    include-after-body: footer.html
+    anchor-sections: false
+---
+
+:::: {.cv-page}
+
+# Developmental Science Lab
+
+Department of Psychology and Neuroscience, Temple University\
+Director: [Peter Marshall](/)
+
+Our research is on perception and action in infants and young children. I started the lab in 2004, when I moved to Temple from the University of Maryland.
+
+For many years we mostly used EEG, looking at how infants respond to seeing other people act and how body maps develop in the infant brain. More recently we have been working with computer scientists to study how infants reach for and grasp objects, using video, some of it filmed by families at home. We have also done some work on how children interact with robots and AI.
+
+## Former lab members {#people}
+
+### Postdocs
+
+Melissa Horger, Exponent\
+Guannan Shen, [Rutgers University-Camden](https://psychology.camden.rutgers.edu/faculty/)
+
+### Graduate students
+
+Allison Langer (Ph.D. 2026), [University of Pennsylvania](https://research.upenn.edu/news/2026-2027-cohort-of-provosts-postdoctoral-fellows-named/)\
+Kaitlyn Eulau (Campbell) (Ph.D. 2025, then postdoc in the lab), [Baylor University](https://sites.baylor.edu/bear/meet-our-team/)\
+Brydie Boyle (M.S. 2021)\
+Staci Weiss (Ph.D. 2020), [University of Roehampton](https://pure.roehampton.ac.uk/portal/en/persons/staci-weiss/)\
+Ashley Drew (Ph.D. 2017), [I-LABS, University of Washington](https://ilabs.uw.edu/i-labs-ashley-drew-phd)\
+Joni Saby (Ph.D. 2014), [Children's Hospital of Philadelphia](https://www.research.chop.edu/people/joni-n-saby)\
+Lorna Quandt (Ph.D. 2013), [Gallaudet University](https://gallaudet.edu/visual-language-visual-learning/action-and-brain-lab/)\
+Nathan Smyk
+
+## Selected papers {#papers}
+
+Full list in my [CV](/cv.html#publications).
+
+### Grasping
+
+::: {.cv-refs}
+Campbell, K., Horger, M. N., Pavlakos, G., Simonetti, V., Bulgheroni, M., Parma, V., & Marshall, P. J. (2026). Longitudinal infant prehension development: Novel insights from the moment of first contact. *Developmental Psychobiology*, *68*, e70218. <https://doi.org/10.1002/dev.70218>
+
+Campbell, K., Horger, M. N., Pavlakos, G., Parma, V. & Marshall, P. J. (2026). Dynamics of infant preshaping: Longitudinal analysis using automated hand pose tracking from home video. *Infant Behavior and Development*, *84*, 102232. <https://doi.org/10.1016/j.infbeh.2026.102232>
+:::
+
+### Body maps
+
+::: {.cv-refs}
+Horger, M. N., Campbell, K., & Marshall, P. J. (2024). Electrophysiological responses to digit stimulation in a tactile oddball paradigm. *International Journal of Psychophysiology, 203*, Article 112391. <https://doi.org/10.1016/j.ijpsycho.2024.112391>
+
+Shen, G., Meltzoff, A. N., Weiss, S. M., & Marshall, P. J. (2020). Body representation in infants: Categorical boundaries of body parts as assessed by somatosensory mismatch negativity. *Developmental Cognitive Neuroscience*, *44*, 100795. <https://doi.org/10.1016/j.dcn.2020.100795>
+
+Meltzoff, A. N., Saby, J. N., & Marshall, P. J. (2019). Neural representations of the body in 60-day-old human infants. *Developmental Science*, *22*, e12698. <https://doi.org/10.1111/desc.12698>
+
+Drew, A. R., Meltzoff, A. N., & Marshall, P. J. (2018). Interpersonal influences on body representations in the infant brain. *Frontiers in Psychology*, *9*, 2601. <https://doi.org/10.3389/fpsyg.2018.02601>
+
+Weiss, S. M., Meltzoff, A. N., & Marshall, P. J. (2018). Neural measures of anticipatory bodily attention in children: Relations with executive function. *Developmental Cognitive Neuroscience*, *34*, 148–158. <https://doi.org/10.1016/j.dcn.2018.08.002>
+
+Marshall, P. J., & Meltzoff, A. N. (2015). Body maps in the infant brain. *Trends in Cognitive Sciences*, *19*, 499–505. <https://doi.org/10.1016/j.tics.2015.06.012>
+
+Saby, J. N., Meltzoff, A. N., & Marshall, P. J. (2015). Neural body maps in human infants: Somatotopic responses to tactile stimulation in 7-month-olds. *NeuroImage*, *118*, 74–78. <https://doi.org/10.1016/j.neuroimage.2015.05.097>
+:::
+
+### Action and imitation
+
+::: {.cv-refs}
+Quandt, L. C., & Marshall, P. J. (2014). The effect of action experience on sensorimotor EEG rhythms during action observation. *Neuropsychologia*, *56*, 401–408. <https://doi.org/10.1016/j.neuropsychologia.2014.02.015>
+
+Saby, J. N., Meltzoff, A. N., & Marshall, P. J. (2013). Infants' somatotopic neural responses to seeing human actions: I've got you under my skin. *PLOS ONE*, *8*, e77905. <https://doi.org/10.1371/journal.pone.0077905>
+
+Saby, J. N., Marshall, P. J., & Meltzoff, A. N. (2012). Neural correlates of being imitated: An EEG study in preverbal infants. *Social Neuroscience*, *7*, 650–661. <https://doi.org/10.1080/17470919.2012.691429>
+
+Saby, J. N., Marshall, P. J., Smythe, R., Bouquet, C. A., & Comalli, C. E. (2011). An investigation of the determinants of motor contagion in preschool children. *Acta Psychologica*, *138*, 231–236. <https://doi.org/10.1016/j.actpsy.2011.06.008>
+
+Marshall, P. J., Young, T., & Meltzoff, A. N. (2011). Neural correlates of action observation and execution in 14-month-old infants: An event-related EEG desynchronization study. *Developmental Science*, *14*, 474–480. <https://doi.org/10.1111/j.1467-7687.2010.00991.x>
+
+Marshall, P. J., Bouquet, C. A., Shipley, T. F., & Young, T. (2009). Effects of brief imitative experience on EEG desynchronization during action observation. *Neuropsychologia*, *47*, 2100–2106. <https://doi.org/10.1016/j.neuropsychologia.2009.03.022>
+:::
+
+### Robots and AI
+
+::: {.cv-refs}
+Langer, A., Martinez, S., Marshall, P. J., & Chein, J. (2026). Children's susceptibility to content generated by artificial intelligence. *Technology in Society, 86*, 103303. <https://doi.org/10.1016/j.techsoc.2026.103303>
+
+Langer, A., Wilson, J. R., Howard, L., & Marshall, P. J. (2026). The influence of individual characteristics on children's learning with a social robot versus a human. *Scientific Reports, 16*, 3488. <https://doi.org/10.1038/s41598-025-27476-x>
+
+Langer, A., Marshall, P. J., & Levy-Tzedek, S. (2023). Ethical considerations in child-robot interactions. *Neuroscience & Biobehavioral Reviews, 151*, Article 105230. <https://doi.org/10.1016/j.neubiorev.2023.105230>
+
+Smyk, N. J., Weiss, S. M., & Marshall, P. J. (2018). Sensorimotor oscillations during a reciprocal touch paradigm with a human or robot partner. *Frontiers in Psychology*, *9*, 2280. <https://doi.org/10.3389/fpsyg.2018.02280>
+:::
+
+## Contact {#contact}
+
+Weiss Hall, 1701 North 13th Street, Philadelphia, PA 19122\
+[peter.marshall@temple.edu](mailto:peter.marshall@temple.edu)
+
+::::

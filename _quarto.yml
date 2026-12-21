@@ -6,6 +6,7 @@ project:
     - psychology-2125.qmd
     - psychology-2125-background.qmd
     - cv.qmd
+    - devscilab.qmd
   resources:
     - CNAME
 lang: en
