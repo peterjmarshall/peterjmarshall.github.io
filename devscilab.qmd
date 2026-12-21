@@ -13,7 +13,7 @@ format:
 # Developmental Science Lab
 
 Department of Psychology and Neuroscience, Temple University\
-Director: [Peter Marshall](/)
+Director: [Peter J. Marshall](/)
 
 I started the lab in 2004. For many years we used behavioral methods and EEG to study how infants and young children relate their own actions to the actions of other people. That got us interested in how body maps develop in the brain. More recently we have been working with computer scientists on how infants reach for and grasp objects, using video, some of it filmed by families at home. We have also done some work on how children interact with robots and AI.
 
