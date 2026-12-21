@@ -68,7 +68,7 @@ Marshall, P. J., & Meltzoff, A. N. (2015). Body maps in the infant brain. *Trend
 Saby, J. N., Meltzoff, A. N., & Marshall, P. J. (2015). Neural body maps in human infants: Somatotopic responses to tactile stimulation in 7-month-olds. *NeuroImage*, *118*, 74–78. <https://doi.org/10.1016/j.neuroimage.2015.05.097>
 :::
 
-### Mu rhythm and imitation
+### Action and imitation
 
 ::: {.cv-refs}
 Quandt, L. C., & Marshall, P. J. (2014). The effect of action experience on sensorimotor EEG rhythms during action observation. *Neuropsychologia*, *56*, 401–408. <https://doi.org/10.1016/j.neuropsychologia.2014.02.015>
