@@ -50,7 +50,7 @@ Campbell, K., Horger, M. N., Pavlakos, G., Simonetti, V., Bulgheroni, M., Parma,
 Campbell, K., Horger, M. N., Pavlakos, G., Parma, V. & Marshall, P. J. (2026). Dynamics of infant preshaping: Longitudinal analysis using automated hand pose tracking from home video. *Infant Behavior and Development*, *84*, 102232. <https://doi.org/10.1016/j.infbeh.2026.102232>
 :::
 
-### Touch and body maps
+### Body maps
 
 ::: {.cv-refs}
 Horger, M. N., Campbell, K., & Marshall, P. J. (2024). Electrophysiological responses to digit stimulation in a tactile oddball paradigm. *International Journal of Psychophysiology, 203*, Article 112391. <https://doi.org/10.1016/j.ijpsycho.2024.112391>
