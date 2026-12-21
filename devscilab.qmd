@@ -16,9 +16,7 @@ format:
 Department of Psychology and Neuroscience, Temple University\
 Director: [Peter Marshall](/)
 
-Our research is on perception and action in infants and young children. I started the lab in 2004, when I moved to Temple from the University of Maryland.
-
-For many years we mostly used EEG, looking at how infants respond to seeing other people act and how body maps develop in the infant brain. More recently we have been working with computer scientists to study how infants reach for and grasp objects, using video, some of it filmed by families at home. We have also done some work on how children interact with robots and AI.
+The lab was started in 2004, and for many years we mostly used a combination of behavioral and neuroscience (mainly EEG) methods to study how infants and young children relate their own actions and capabilities to the actions of other people. As part of this work we are interested in how body maps develop in the brain. Related to this interest, we have been working with computer scientists to study how infants reach for and grasp objects, using video, some of it filmed by families at home. We have also done some work on how children interact with robots and AI.
 
 ## Former lab members {#people}
 
