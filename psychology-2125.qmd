@@ -59,19 +59,19 @@ In summer 2025, the APS journal *Perspectives on Psychological Science* put out 
 
 This was definitely not a straightforward assignment. I wonder how many psychologists in 1925 would have recognized much of what goes on in a psychology department today. In any case, I sent in a proposal and a few weeks later was invited to write a full paper.
 
-With a limit of 5,000 words, I had little room to elaborate on some of the claims I made in the article. Looking at it again now, I find that there are also places where I would like to clarify what I meant. Hence this page, which turned out to be longer than the article itself.
+With a limit of 5,000 words, I had little room to elaborate on some of the claims I made in the article. Looking at the final version again some months later, there are places where I would like to clarify what I meant. Hence this page, although it turned out to be longer than the article itself.
 
-On a [separate page](/psychology-2125-background.html) I describe how I came to the views expressed in the paper and how they relate to my teaching. On that page and the present one I also refer to readings in two online resources I put together, [*About Development*](https://aboutdevelopment.org/) and [*Enacting Life*](https://enacting.life/).
+On a [separate page](/psychology-2125-background.html) I talk about how I came to the views expressed in the paper and describe how they relate to my teaching. On that page and the present one I also refer to readings in two online resources I put together, [*About Development*](https://aboutdevelopment.org/) and [*Enacting Life*](https://enacting.life/).
 
 ## What Is the Argument? {#what-is-the-argument}
 
 Basically, I am saying that in psychology we have a tendency to take for granted some of the very things we are trying to explain.
 
-If something happens reliably in development, we often implicitly assume that the outcome was somehow specified in advance. We appeal to stable characteristics of a person to explain their behavior, leaving open the question of what sustains that stability. And in thinking about cognition as information processing, we can easily overlook the question of how the information came to mean anything to an individual person.
+If something happens reliably in development, we often implicitly assume that the outcome was somehow specified in advance. We appeal to stable characteristics of a person to explain their behavior, leaving open the question of what sustains that stability. And in thinking about cognition as information processing, we can easily overlook the question of how the information came to mean anything to an individual person. These might seem like three different complaints, but I am suggesting that they have something in common, and that this commonality highlights a problem that runs through contemporary psychology.
 
-The title of the article is “Psychology in 2125: A Developmental Science of Living Sense-Making.” I come closest to saying what I mean by a developmental science towards the end of the article, where I suggest that the field would ask “how ways of perceiving, acting, remembering, feeling, and relating become organized through development and how they are sustained or remade as conditions change.”
+The title of the article is “Psychology in 2125: A Developmental Science of Living Sense-Making.” I come closest to saying what I mean by a developmental science towards the end of the article, where I suggest that the field would ask “how ways of perceiving, acting, remembering, feeling, and relating become organized through development and how they are sustained or remade as conditions change.” Part of the rationale for this current background page is to unpack this.
 
-The other part of my forecast concerns *sense-making*, an enactivist term for how things come to matter to a living being through its own activity. I specify *living sense-making*, but we could ask what other kinds of sense-making there are. On the view I take, the adjective is redundant, but the question is hard to avoid in the age of generative AI.
+The other part of my forecast concerns *sense-making*, a term borrowed from enactivism for how things come to matter to a living being through its own activity. I specify *living sense-making*, but we could ask what other kinds of sense-making there are. On the view I take, "living" is redundant, but the question is hard to avoid in the age of generative AI.
 
 ## Biology and Development {#biology-and-development}
 
@@ -119,17 +119,17 @@ Partly through my acquaintance with the attachment literature and partly through
 
 ## Sense-Making and Embodiment {#sense-making}
 
-One of the things I value in the work of Margaret Beale Spencer is her insistence on vulnerability as a condition that all human beings share (Spencer, 2023). I wonder how much of our own vulnerability becomes apparent to us only when something we have long been able to count on is no longer available.
+I've recently had more exposure to the work of Margaret Beale Spencer and her insistence on vulnerability as a condition that all human beings share (Spencer, 2023). This interests me for a couple of reasons. First, it relates to understanding what holds things together and how things can come apart. Vulnerability may be universal, but for Spencer (2024) the supports that people have available to them are unequally distributed, for reasons that include race and class.
 
-Central to Spencer’s phenomenological variant of ecological systems theory (PVEST) is how young people experience and interpret the circumstances of their lives, and how those interpretations enter into the course of their subsequent development (Spencer et al., 1997).
+Second, it relates to my interest in sense-making, which I take to be a defining characteristic of living beings. Central to Spencer’s phenomenological variant of ecological systems theory (PVEST) is how young people experience and interpret the circumstances of their lives, and how those interpretations enter into the course of their subsequent development (Spencer et al., 1997).
 
-Vulnerability may be universal, but for Spencer (2024) the supports that people have available to them are very unequally distributed, for reasons that include race and class. There is also the question of who decides what counts as support. As researchers we might go to considerable lengths to establish the availability of various kinds of support in a child’s life without asking whether the child would have come up with much the same list.
+ There is also the related question of who decides what counts as support. As researchers we might go to considerable lengths to establish the availability of various kinds of support in a child’s life without asking whether the child would have come up with much the same list.
 
-In the *Perspectives* article I make quite a bit of the tendency in psychology to take the meaning of things for granted. In discussing the development of a frog I raised the question of how much of what we know about the eventual outcome we may have read into our description of the fertilized egg. I think we run into a similar difficulty when we describe someone’s circumstances in terms that already presume their significance for that person.
+In the *Perspectives* article I make quite a bit of the tendency in psychology to take the meaning of things for granted. We need to be careful not to describe someone’s circumstances in terms that already presume their significance for that person.
 
-My own interest in these questions grew out of an interest in embodiment, particularly Willis Overton’s (2008) treatment of embodiment as a “bridge construct” joining three standpoints on the body. We can view the body as form, as actively engaged with the world, and as lived experience. What has exercised me over the years is how the three are related developmentally (see also Marshall et al., 2021).
+My own interest in these questions grew out of an interest in embodiment, particularly Willis Overton’s (2008) treatment of embodiment as a “bridge construct” joining three standpoints on the body. We can view the body as form, as actively engaged with the world, and as lived experience. What has captured my interestover the years is how the three are related developmentally (see also Marshall et al., 2021).
 
-But why *living* sense-making? One of the attractions of the enactivist literature for me is that it takes seriously the possibility that an answer to the question of how anything comes to matter to anyone might have something to do with the rather peculiar organization of living things. I have found Dave Ward’s (2026) “What Is Enactivism?” helpful in understanding the biological commitments of this approach.
+But why *living* sense-making? One of the attractions of the enactivist literature for me is that it takes seriously the possibility that an answer to the question of how anything comes to matter to anyone might have something to do with the rather peculiar organization of living things.
 
 In the article I describe living systems as self-producing and self-maintaining, “their activity answerable to their own continued existence.” There is a certain precariousness to being alive. The conditions under which a living being can continue to exist have to be continually maintained, in part through its own activity. It is here that some of the enactivist literature locates the beginnings of a distinction between things going better or worse for an organism, from the organism’s own point of view (Di Paolo, 2005; see also Weber & Varela, 2002).
 
